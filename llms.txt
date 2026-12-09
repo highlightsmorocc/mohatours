@@ -1,0 +1,28 @@
+# Mohatours
+
+> Mohatours is a local travel agency based in Marrakech, Morocco, offering private Sahara desert tours (Merzouga, Zagora), a Fes to Marrakech desert route and day trips to the Ourika Valley, Essaouira and the Ouzoud waterfalls. All tours are private with pickup at the traveller's riad or hotel. Bookings via WhatsApp +212 668 561 321. Languages: English and Spanish.
+
+## Key pages (English)
+- [Home](https://highlightsmorocc.github.io/mohatours/)
+- [All tours](https://highlightsmorocc.github.io/mohatours/tours/)
+- [3-Day Marrakech to Merzouga Desert Tour](https://highlightsmorocc.github.io/mohatours/tours/3-day-marrakech-merzouga-desert-tour/): Erg Chebbi dunes, camel ride at sunset and a night in a Berber desert camp.
+- [2-Day Marrakech to Zagora Desert Tour](https://highlightsmorocc.github.io/mohatours/tours/2-day-marrakech-zagora-desert-tour/): The shortest way to sleep in the Sahara: kasbahs, palm groves and a desert camp.
+- [3-Day Fes to Marrakech Desert Tour](https://highlightsmorocc.github.io/mohatours/tours/3-day-fes-to-marrakech-desert-tour/): Cedar forests, Merzouga dunes and the gorges, ending in Marrakech.
+- [Ourika Valley & Atlas Mountains Day Trip](https://highlightsmorocc.github.io/mohatours/tours/ourika-valley-atlas-day-trip/): Berber villages, waterfalls in Setti Fatma and lunch by the river.
+- [Essaouira Day Trip from Marrakech](https://highlightsmorocc.github.io/mohatours/tours/essaouira-day-trip-from-marrakech/): Atlantic ocean, blue boats, a UNESCO medina and argan trees with goats.
+- [Ouzoud Waterfalls Day Trip](https://highlightsmorocc.github.io/mohatours/tours/ouzoud-waterfalls-day-trip/): The highest waterfalls in North Africa, olive groves and wild monkeys.
+- [About](https://highlightsmorocc.github.io/mohatours/about/)
+- [FAQ](https://highlightsmorocc.github.io/mohatours/faq/)
+- [Contact](https://highlightsmorocc.github.io/mohatours/contact/)
+
+## Páginas clave (Español)
+- [Inicio](https://highlightsmorocc.github.io/mohatours/es/)
+- [Tours](https://highlightsmorocc.github.io/mohatours/es/tours/)
+- [Tour de 3 días de Marrakech al desierto de Merzouga](https://highlightsmorocc.github.io/mohatours/es/tours/tour-3-dias-marrakech-desierto-merzouga/): Dunas de Erg Chebbi, paseo en camello al atardecer y noche en un campamento bereber.
+- [Tour de 2 días de Marrakech al desierto de Zagora](https://highlightsmorocc.github.io/mohatours/es/tours/tour-2-dias-marrakech-desierto-zagora/): La forma más corta de dormir en el Sáhara: kasbahs, palmerales y campamento.
+- [Tour de 3 días de Fez a Marrakech por el desierto](https://highlightsmorocc.github.io/mohatours/es/tours/tour-3-dias-fez-marrakech-por-el-desierto/): Bosques de cedros, dunas de Merzouga y gargantas, terminando en Marrakech.
+- [Excursión al valle del Ourika y el Atlas](https://highlightsmorocc.github.io/mohatours/es/tours/excursion-valle-ourika-atlas/): Pueblos bereberes, cascadas de Setti Fatma y almuerzo junto al río.
+- [Excursión a Essaouira desde Marrakech](https://highlightsmorocc.github.io/mohatours/es/tours/excursion-essaouira-desde-marrakech/): Océano Atlántico, barcas azules, medina UNESCO y cabras en los arganes.
+- [Excursión a las cascadas de Ouzoud](https://highlightsmorocc.github.io/mohatours/es/tours/excursion-cascadas-de-ouzoud/): Las cascadas más altas del norte de África, olivos y monos salvajes.
+- [Preguntas frecuentes](https://highlightsmorocc.github.io/mohatours/es/preguntas-frecuentes/)
+- [Contacto](https://highlightsmorocc.github.io/mohatours/es/contacto/)
