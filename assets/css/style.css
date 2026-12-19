@@ -10,7 +10,7 @@
   --wrap:1200px;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:clip}
 body{margin:0;font-family:var(--ff);color:var(--ink);background:var(--paper);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit;text-decoration:none}
@@ -47,7 +47,10 @@ p{margin:0 0 1em}
 .btn-line:hover{background:var(--navy);color:#fff}
 
 /* Header */
-.site-header{position:sticky;top:0;z-index:50;background:rgba(2,30,64,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line-d)}
+.site-header{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line-d)}
+/* Blur lives on a pseudo-element: backdrop-filter on the header itself would make it the containing block
+   of the fixed mobile menu, pinning the menu to the header and causing horizontal scroll on phones. */
+.site-header::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(2,30,64,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:76px}
 .logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-size:1.45rem;font-weight:800;letter-spacing:-.02em}
 .logo svg{width:36px;height:36px}
@@ -67,7 +70,8 @@ p{margin:0 0 1em}
 @media (max-width:1060px){
   .burger{display:inline-flex}
   .menu{position:fixed;inset:0 0 0 auto;width:min(82vw,340px);flex-direction:column;padding:6rem 1.5rem 2rem;background:var(--navy);transform:translateX(100%);transition:var(--t);gap:.2rem;box-shadow:var(--shadow-lg)}
-  .menu.open{transform:none}
+  .menu{visibility:hidden;height:100vh;height:100dvh;overflow-y:auto;z-index:-1}
+  .menu.open{transform:none;visibility:visible}
   .menu a{padding:.9rem 1rem;font-size:.95rem}
   .menu a::after{display:none}
   .nav-cta{display:none}

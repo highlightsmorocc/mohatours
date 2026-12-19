@@ -7,8 +7,10 @@
       var open = menu.classList.toggle('open');
       burger.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
-    menu.addEventListener('click', function (e) {
-      if (e.target.tagName === 'A') { menu.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); }
+    var closeMenu = function () { menu.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); };
+    menu.addEventListener('click', function (e) { if (e.target.closest('a')) closeMenu(); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menu.classList.contains('open')) { closeMenu(); burger.focus(); }
     });
   }
 
@@ -21,19 +23,26 @@
   } else { els.forEach(function (el) { el.classList.add('in'); }); }
 
   // Booking form -> opens WhatsApp with a ready message (no server needed)
-  var form = document.querySelector('form[data-wa]');
-  if (form) {
+  document.querySelectorAll('form[data-wa]').forEach(function (form) {
+    // No past travel dates
+    var d = form.querySelector('input[type="date"]');
+    if (d) { var n = new Date(); d.min = new Date(n.getTime() - n.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (form.querySelector('.hp input').value) return; // honeypot
+      var hp = form.querySelector('.hp input');
+      if (hp && hp.value) return; // honeypot
       var lines = [form.getAttribute('data-intro')];
       form.querySelectorAll('[data-label]').forEach(function (f) {
         if (f.value) lines.push(f.getAttribute('data-label') + ': ' + f.value);
       });
       var url = 'https://wa.me/' + form.getAttribute('data-wa') + '?text=' + encodeURIComponent(lines.join('\n'));
-      window.open(url, '_blank', 'noopener');
+      // Open WhatsApp in a new tab; if the browser blocks it (common on mobile and in-app
+      // browsers), open WhatsApp in this tab instead so the request is never lost.
+      var w = window.open(url, '_blank');
+      if (!w) { window.location.href = url; return; }
+      try { w.opener = null; } catch (err) {}
       var thanks = form.getAttribute('data-thanks');
       if (thanks) setTimeout(function () { window.location.href = thanks; }, 400);
     });
-  }
+  });
 })();
